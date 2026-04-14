@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AI Page Assistant",
+  "version": "1.0.0",
+  "description": "Summarize the visible text on the current page.",
+  "action": {
+    "default_title": "AI Page Assistant",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["<all_urls>", "http://localhost:3000/*"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+

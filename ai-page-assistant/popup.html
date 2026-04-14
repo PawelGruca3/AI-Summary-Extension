@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Page Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div class="title">AI Page Assistant</div>
+        <div class="subtitle">Summarize the current page with OpenAI</div>
+      </header>
+
+      <section class="controls">
+        <div class="buttonRow">
+          <button id="summarizeBtn" class="primary">
+          <span class="btnText">Summarize Page</span>
+          <span class="spinner" aria-hidden="true"></span>
+          </button>
+          <button id="explainBtn" class="secondary">Explain Selection</button>
+        </div>
+        <div id="status" class="status" aria-live="polite"></div>
+      </section>
+
+      <section class="output">
+        <div class="outputHeader">
+          <label class="label" for="summary">Result</label>
+          <button id="copyBtn" class="ghost" type="button">Copy</button>
+        </div>
+        <textarea id="summary" class="textarea" placeholder="Click “Summarize Page” to generate a summary..." readonly></textarea>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
+
